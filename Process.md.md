@@ -8,4 +8,7 @@ Agile development is state of the art. Individuals and interactions are more imp
 It depends on what we are doing, but generally you can't skip processes. Instead we should keep them as lean and efficient as possible, but not leaner.
 
 ## What is a process?
-A process is a series of actions in order to achieve a goal.
+A process is a series of performed actions in order to achieve a goal.
+
+## Formalizing the process
+Normally a process needs to be described and some parts of the process description will be subjects to xxx like ISO 9001:2015
