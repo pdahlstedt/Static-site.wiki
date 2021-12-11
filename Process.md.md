@@ -12,3 +12,9 @@ A process is a series of performed actions in order to achieve a goal.
 
 ## Formalizing the process
 Normally a process needs to be described and some parts of the process description will be subjects to xxx like ISO 9001:2015
+
+## Responsibility and Accountability
+### This is story about four people named Everybody, Somebody, Anybody, and Nobody.
+There was an important job to be done and Everybody was asked to do it.  
+Everybody was sure that Somebody would do it. Anybody could have done it, but Nobody did it. Somebody got angry about it, because it was Everybody´s job. Everybody thought Anybody could do it but Nobody realized that Everybody wouldn't do it. It ended up that Everybody blamed Somebody when Nobody did what Anybody could have done. 
+ 
